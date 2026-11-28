@@ -1,0 +1,6 @@
+@StayBook.Api_HostAddress = http://localhost:5048
+
+GET {{StayBook.Api_HostAddress}}/api/catalog/accommodations
+Accept: application/json
+
+###

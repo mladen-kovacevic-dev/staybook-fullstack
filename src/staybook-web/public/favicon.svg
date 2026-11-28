@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="StayBook">
+  <defs>
+    <linearGradient id="staybook-mark" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#153f35" />
+      <stop offset="1" stop-color="#b3623c" />
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#staybook-mark)" />
+  <text x="24" y="30" fill="#fffdfa" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="middle">SB</text>
+</svg>

@@ -1,0 +1,49 @@
+# Environment and local secrets
+**/.env
+**/.env.*
+!**/.env.example
+*.pfx
+*.p12
+*.snk
+*.key
+
+# .NET build and test output
+**/bin/
+**/obj/
+**/TestResults/
+**/artifacts/
+*.nupkg
+*.user
+*.suo
+
+# Frontend dependencies and generated output
+**/node_modules/
+**/dist/
+**/dist-ssr/
+**/.vite/
+**/coverage/
+*.tsbuildinfo
+*.local
+
+# Runtime data
+src/StayBook.Api/App_Data/*.db
+src/StayBook.Api/App_Data/*.db-*
+src/StayBook.Api/App_Data/*.sqlite*
+
+# Logs and diagnostics
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE metadata
+.vs/
+.vscode/
+.idea/
+*.rsuser
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
