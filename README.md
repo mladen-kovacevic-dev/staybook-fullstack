@@ -1,3 +1,5 @@
+> **FTN Novi Sad (PSI / E3) — Predmet:** **WEB** — *Web programiranje*
+
 # StayBook
 
 StayBook is a full-stack accommodation reservation platform with dedicated workflows for guests, hosts, and administrators. It combines a typed React interface with an ASP.NET Core Minimal API, role-based JWT authorization, and relational persistence through Entity Framework Core and SQLite.
